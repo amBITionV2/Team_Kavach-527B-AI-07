@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / build directories
+dist/
+build/
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend - Python virtual environment
+# Replace 'venv' with the actual name of your virtual environment folder
+backend/venv/
+backend/.venv/
+backend/env/
+
+# Environment variables
+.env
+*.env
+
+# IDE and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+
+# Log files
+*.log
